@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #f4f7fb;
+  color: #18212f;
+}
+
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+.prose a {
+  color: #2f7d68;
+  text-decoration: none;
+}
+
+.prose a:hover {
+  text-decoration: underline;
+}
